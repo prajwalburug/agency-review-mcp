@@ -14,7 +14,7 @@ List each step, owner, active minutes, waiting time and runs per week. Rank by w
 
 2. Check demand
 
-I tried 5 LinkedIn searches with Treg. The same post ranked first all 5 times.
+I ran 5 LinkedIn searches in Treg with words from one post. It ranked first every time.
 
 Open each post. Count each person once, if they describe the problem in their own business in the last 90 days. Drop sellers and surveys. Show quote, date, link. Zero is OK.
 
