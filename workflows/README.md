@@ -70,4 +70,4 @@ Show booked / unique leads, percentages and percentage-point changes. If samples
 Illustration only: Mock data, same leads. Same day: 1/35 to 1/43 (2.9% to 2.3%). By next day: 3/35 to 5/43 (8.6% to 11.6%). The direction changes. Wait for more data.
 ```
 
-By [Prajwal Burug](https://x.com/Prajwalburug13)
+Follow Prajwal Burug on [X](https://x.com/Prajwalburug13), [LinkedIn](https://www.linkedin.com/in/prajwal-burug/) or [Instagram](https://www.instagram.com/prajwal_burugu/).
